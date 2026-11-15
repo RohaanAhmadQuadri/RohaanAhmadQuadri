@@ -1,260 +1,166 @@
+<!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <div align="center">
-  
-# Hi 👋, I'm **Rohaan Ahmad Quadri**
 
-### 💻 Backend Developer • Java Programmer • Full Stack Learner • DSA Enthusiast
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:203a43,100:00ff7f&text=Rohaan%20Ahmad%20Quadri&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20FastAPI%20%E2%80%A2%20DSA&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=00FF7F&center=true&vCenter=true&width=700&lines=Backend+Developer;Java+Programmer;FastAPI+%7C+React+Developer;DSA+Enthusiast;Always+Learning+Something+New+%F0%9F%9A%80" />
+<a href="https://github.com/RohaanAhmadQuadri">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=00FF7F&center=true&vCenter=true&width=720&height=50&lines=Building+scalable+backends+%E2%9A%99%EF%B8%8F;Solving+DSA+in+Java+%E2%98%95;FastAPI+%7C+React+%7C+MySQL+%7C+JWT;Always+learning+something+new+%F0%9F%9A%80" alt="typing"/>
+</a>
 
-<br>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=RohaanAhmadQuadri&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=RohaanAhmadQuadri&label=Profile%20Views&color=00ff7f&style=flat-square" alt="views"/>
+<img src="https://img.shields.io/github/followers/RohaanAhmadQuadri?label=Followers&style=flat-square&color=00ff7f&labelColor=0d1117" alt="followers"/>
+<img src="https://img.shields.io/github/stars/RohaanAhmadQuadri?label=Stars&style=flat-square&color=00ff7f&labelColor=0d1117&affiliations=OWNER" alt="stars"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/rohaan-ahmad-quadri-b36253317/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:rohaanahmadquadriofficial@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://leetcode.com/u/rohaanahmadquadri/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="https://instagram.com/rohaan_ahmadquadri"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 
 </div>
 
----
+<br/>
 
-# 🚀 About Me
+<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+## 👨‍💻 About Me
 
-🎓 Third Semester **B.Tech Computer Science Engineering Student**
+<table>
+<tr>
+<td width="60%" valign="top">
 
-💻 Passionate about **Backend Development** and **Full Stack Web Development**
+```yaml
+name:        Rohaan Ahmad Quadri
+role:        Backend Developer (in the making)
+education:   B.Tech CSE — 3rd Semester
+focus:       Backend • REST APIs • Auth • System Design
+building:    Campus Connect ERP
+solving:     DSA in Java
+goal:        Backend Software Engineer
+motto:       "Code. Learn. Build. Repeat."
+```
 
-☕ Solving **Data Structures & Algorithms** using **Java**
+</td>
+<td width="40%" valign="top">
 
-🚀 Currently building **Campus Connect ERP** using **React, FastAPI, MySQL & JWT Authentication**
+- 🔭 Building **Campus Connect ERP**
+- 🌱 Learning **System Design** & **PostgreSQL**
+- ☕ Practising **DSA** with Java
+- 💬 Ask me about **FastAPI, JWT, REST APIs**
+- ⚡ I turn ideas into practical software
 
-📚 Exploring **System Design, REST APIs, Databases, and Software Engineering**
+</td>
+</tr>
+</table>
 
-🌱 Continuously learning modern technologies and improving my development skills
+<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
+## 🧰 Tech Stack
 
-🎯 Goal: **Become a Backend Software Engineer**
+<div align="center">
 
-⚡ I enjoy transforming ideas into practical software solutions.
+| | |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,py,cpp,c,js&theme=dark" height="40"/> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" height="40"/> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask&theme=dark" height="40"/> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" height="40"/> |
+| **Data / ML** | <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch&theme=dark" height="40"/> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,powershell&theme=dark" height="40"/> |
 
-💡 Interested in **Backend Architecture, REST APIs, Authentication Systems, and Scalable Web Applications**
+</div>
 
----
+<!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
+## 🚀 Featured Projects
 
-# 🌱 Currently Learning
+### 🎓 Campus Connect ERP &nbsp; ![status](https://img.shields.io/badge/status-in%20development-yellow?style=flat-square)
 
-- Advanced Java
-- FastAPI
-- PostgreSQL
-- System Design
-- Software Engineering
-- Backend Best Practices
+A modern **College ERP system** that simplifies student and faculty management.
 
----
+| Layer | Tech |
+|:--|:--|
+| Frontend | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+| Backend | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
+| Database | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
 
-# 🚀 Featured Projects
+<details>
+<summary><b>✨ Current features (click to expand)</b></summary>
 
-## 🎓 Campus Connect ERP
+- 🔐 Secure login with JWT
+- 👨‍🎓 Student dashboard & profile
+- 📊 Attendance management
+- 📚 Subject details
+- ⚡ FastAPI REST APIs on a MySQL database
 
-A modern **College ERP System** focused on simplifying student and faculty management using modern web technologies.
+</details>
 
-### Tech Used
+<br/>
 
-- React
-- FastAPI
-- MySQL
-- JWT Authentication
+- 💹 **ScriptTradeX** — strengthening practical full-stack and software-engineering skills.
+- 🐞 **Nexus Debug** — tackling real-world development problems.
 
-### Current Features
+<!-- ═══════════════════════ LEARNING ═══════════════════════ -->
+## 🌱 Currently Learning
 
-- 🔐 Secure Login using JWT
-- 👨‍🎓 Student Dashboard
-- 👤 Student Profile
-- 📊 Attendance Management
-- 📚 Subject Details
-- ⚡ FastAPI REST APIs
-- 💾 MySQL Database
+<div align="center">
 
-> 🚧 **Project Status:** Under Active Development
-
----
-
-## 💹 ScriptTradeX
-
-A project developed to strengthen practical knowledge of full-stack web development and software engineering.
-
----
-
-## 🐞 Nexus Debug
-
-A project focused on solving real-world development problems and improving software engineering skills.
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://instagram.com/rohaan_ahmadquadri">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/rohaan-ahmad-quadri-b36253317/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:rohaanahmadquadriofficial@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/rohaanahmadquadri/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-</p>
-
----
-
-# 💻 Tech Stack
-
-## 👨‍💻 Programming Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-
----
-
-## 🌐 Frontend Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
----
-
-## ⚙️ Backend Development
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
+![Advanced Java](https://img.shields.io/badge/Advanced%20Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
----
-
-## 🗄️ Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
----
-
-## 📊 Data Science & Machine Learning
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
----
-
-## 🛠️ Developer Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-
----
-
-# 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=RohaanAhmadQuadri&show_icons=true&theme=merko&hide_border=true" />
-
-<br><br>
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=RohaanAhmadQuadri&layout=compact&theme=merko&hide_border=true" />
+![System Design](https://img.shields.io/badge/System%20Design-8A2BE2?style=for-the-badge)
+![Best Practices](https://img.shields.io/badge/Backend%20Best%20Practices-00ff7f?style=for-the-badge&logoColor=black)
 
 </div>
 
----
+<!-- ═══════════════════════ STATS ═══════════════════════ -->
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=RohaanAhmadQuadri&theme=merko&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=RohaanAhmadQuadri&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/00ff7f/RohaanAhmadQuadri" width="85%" alt="contribution chart"/>
 
 </div>
 
----
+<!--
+  🐍 OPTIONAL: Contribution snake animation
+  1. Create .github/workflows/snake.yml in this repo using the Platane/snk action
+  2. Once it runs, uncomment the block below.
 
 <div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RohaanAhmadQuadri&theme=merko" />
-
+  <img src="https://raw.githubusercontent.com/RohaanAhmadQuadri/RohaanAhmadQuadri/output/github-snake-dark.svg" />
 </div>
+-->
 
-<br>
+<!-- ═══════════════════════ ROADMAP ═══════════════════════ -->
+## 🎯 2026 Roadmap
 
+| Goal | Progress |
+|:--|:--|
+| Become proficient in Backend Development | ![](https://geps.dev/progress/55) |
+| Strengthen DSA using Java | ![](https://geps.dev/progress/50) |
+| Build production-ready full-stack projects | ![](https://geps.dev/progress/40) |
+| Learn System Design | ![](https://geps.dev/progress/25) |
+| Secure a Backend Development internship | ![](https://geps.dev/progress/10) |
+| Contribute consistently on GitHub | ![](https://geps.dev/progress/60) |
+
+> 📝 Progress values are placeholders — edit the numbers (`/progress/55`) as you grow.
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=RohaanAhmadQuadri&theme=merko&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RohaanAhmadQuadri&theme=github-compact&hide_border=true"/>
-
-</div>
-
----
-
-# 🎯 2026 Goals
-
-- ✅ Become proficient in Backend Development
-- ✅ Strengthen DSA using Java
-- ✅ Build Production-Ready Full Stack Projects
-- ✅ Learn System Design
-- ✅ Secure a Backend Development Internship
-- ✅ Contribute Consistently on GitHub
-
----
-
-# 💡 Favorite Quote
+<br/>
 
 > **"Consistency beats intensity. Every small commit is progress."**
 
----
+<br/>
 
-<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=4000&pause=1000&color=00FF7F&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!+%E2%AD%90;Let's+build+something+great+together." alt="footer"/>
 
-## ⭐ Thanks for Visiting My Profile!
-
-### *"Code. Learn. Build. Repeat."* 🚀
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f2027,50:203a43,100:00ff7f&section=footer" width="100%" alt="footer wave"/>
 
 </div>
