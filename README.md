@@ -219,7 +219,7 @@ A private, friends-only social platform featuring real-time communication and mu
 </div>
 
 <!-- ═══════════════════════ NEW: SNAKE ═══════════════════════ -->
-
+ 
 ## 🐍 Contribution Snake
 
 <div align="center">
