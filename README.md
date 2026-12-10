@@ -170,31 +170,6 @@ A private, friends-only social platform featuring real-time communication and mu
 
 </div>
 
-<!-- ═══════════════════════ NEW: TROPHIES ═══════════════════════ -->
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=RohaanAhmadQuadri&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=7" alt="GitHub Trophies" />
-
-</div>
-
-<!-- ═══════════════════════ GITHUB ANALYTICS ═══════════════════════ -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RohaanAhmadQuadri&show_icons=true&theme=tokyonight&hide_border=true&title_color=00ff7f&icon_color=00ff7f&include_all_commits=true" alt="GitHub Statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RohaanAhmadQuadri&layout=compact&theme=tokyonight&hide_border=true&title_color=00ff7f" alt="Top Languages" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=RohaanAhmadQuadri&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
 
 <br/>
 
