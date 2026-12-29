@@ -66,46 +66,14 @@ motto:       "Code. Learn. Build. Repeat."
 
 ## 🧰 Tech Stack
 
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,py,cpp,c,js&theme=dark" height="42" alt="Java Python C++ C JavaScript" />
-
-<br/><br/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" height="42" alt="HTML CSS React" />
-
-<br/><br/>
-
-**Backend**
-
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask&theme=dark" height="42" alt="Node.js FastAPI Flask" />
-
-<br/><br/>
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" height="42" alt="MySQL PostgreSQL MongoDB" />
-
-<br/><br/>
-
-**Data & Machine Learning**
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-
-<br/><br/>
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,powershell&theme=dark" height="42" alt="Git GitHub VS Code PowerShell" />
-
-</div>
+<table align="center">
+  <tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=java,py,cpp,c,js&theme=dark" height="32" alt="Java, Python, C++, C, JavaScript" /></td></tr>
+  <tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" height="32" alt="HTML, CSS, React" /></td></tr>
+  <tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask&theme=dark" height="32" alt="Node.js, FastAPI, Flask" /></td></tr>
+  <tr><td><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" height="32" alt="MySQL, PostgreSQL, MongoDB" /></td></tr>
+  <tr><td><b>Data & ML</b></td><td><img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" height="32" alt="PyTorch, Scikit-learn" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" /></td></tr>
+  <tr><td><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,powershell&theme=dark" height="32" alt="Git, GitHub, VS Code, PowerShell" /></td></tr>
+</table>
 
 <!-- ═══════════════════════ PROJECTS ═══════════════════════ -->
 
