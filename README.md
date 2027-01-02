@@ -2,18 +2,18 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:203a43,100:6c7bff&text=Rohaan%20Ahmad%20Quadri&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20FastAPI%20%E2%80%A2%20DSA&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Profile Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:203a43,100:9aa8b8&text=Rohaan%20Ahmad%20Quadri&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20FastAPI%20%E2%80%A2%20DSA&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Profile Header" />
 
 <a href="https://github.com/RohaanAhmadQuadri">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=6c7bff&center=true&vCenter=true&width=720&height=50&lines=Building+scalable+backends+%E2%9A%99%EF%B8%8F;Solving+DSA+in+Java+%E2%98%95;FastAPI+%7C+React+%7C+MySQL+%7C+JWT;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=9aa8b8&center=true&vCenter=true&width=720&height=50&lines=Building+scalable+backends+%E2%9A%99%EF%B8%8F;Solving+DSA+in+Java+%E2%98%95;FastAPI+%7C+React+%7C+MySQL+%7C+JWT;Always+learning+something+new+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=RohaanAhmadQuadri&label=Profile%20Views&color=6c7bff&style=flat-square" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/RohaanAhmadQuadri?label=Followers&style=flat-square&color=6c7bff&labelColor=0d1117" alt="Followers" />
-<img src="https://img.shields.io/github/stars/RohaanAhmadQuadri?label=Stars&style=flat-square&color=6c7bff&labelColor=0d1117&affiliations=OWNER" alt="Stars" />
-<img src="https://img.shields.io/github/last-commit/RohaanAhmadQuadri/RohaanAhmadQuadri?label=Last%20Update&style=flat-square&color=6c7bff&labelColor=0d1117" alt="Last Update" />
+<img src="https://komarev.com/ghpvc/?username=RohaanAhmadQuadri&label=Profile%20Views&color=9aa8b8&style=flat-square" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/RohaanAhmadQuadri?label=Followers&style=flat-square&color=9aa8b8&labelColor=0d1117" alt="Followers" />
+<img src="https://img.shields.io/github/stars/RohaanAhmadQuadri?label=Stars&style=flat-square&color=9aa8b8&labelColor=0d1117&affiliations=OWNER" alt="Stars" />
+<img src="https://img.shields.io/github/last-commit/RohaanAhmadQuadri/RohaanAhmadQuadri?label=Last%20Update&style=flat-square&color=9aa8b8&labelColor=0d1117" alt="Last Update" />
 
 <br/><br/>
 
@@ -134,7 +134,7 @@ A private, friends-only social platform featuring real-time communication and mu
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/System%20Design-8A2BE2?style=for-the-badge" alt="System Design" />
-<img src="https://img.shields.io/badge/Backend%20Best%20Practices-6c7bff?style=for-the-badge&logoColor=black" alt="Backend Best Practices" />
+<img src="https://img.shields.io/badge/Backend%20Best%20Practices-9aa8b8?style=for-the-badge&logoColor=black" alt="Backend Best Practices" />
 
 </div>
 
@@ -145,7 +145,7 @@ A private, friends-only social platform featuring real-time communication and mu
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RohaanAhmadQuadri&bg_color=0d1117&color=6c7bff&line=6c7bff&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RohaanAhmadQuadri&bg_color=0d1117&color=9aa8b8&line=9aa8b8&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity Graph" />
 
 </div>
 
